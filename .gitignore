@@ -1,0 +1,18 @@
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# build artifacts
+dist/
+build/
+
+# flowreel output
+out/
+media/
+graph.json
+
+# misc
+.DS_Store
